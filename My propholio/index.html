@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joseph Omega | Full-Stack Developer</title>
+    <meta name="description" content="Portfolio of Joseph Omega, a Full-Stack Web Developer skilled in HTML, CSS, JavaScript, Python, PHP, Node.js, and Cloud Computing.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo">JO<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <p class="greeting">Hello, I'm</p>
+                    <h1>Joseph <span>Omega</span></h1>
+                    <h2 class="role">Full-Stack Web Developer</h2>
+                    <p class="bio">
+                        Crafting beautiful, responsive, and robust digital experiences. 
+                        I bridge the gap between design and engineering to create 
+                        high-performance web applications.
+                    </p>
+                    <div class="cta-buttons">
+                        <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                        <a href="#skills" class="btn btn-secondary">My Skills</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="profile-card">
+                        <div class="profile-image">
+                            <!-- Placeholder avatar -->
+                            <i class="fa-solid fa-user-astronaut"></i>
+                        </div>
+                        <div class="profile-info">
+                            <h3>Joseph Omega</h3>
+                            <p>Available for work</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Core <span>Expertise</span></h2>
+                    <p>My technical toolkit for building modern applications.</p>
+                </div>
+                
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-solid fa-layer-group"></i></div>
+                        <h3>Full-Stack Dev</h3>
+                        <p>End-to-end web application development from UI to database.</p>
+                    </div>
+                    
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+                        <h3>Frontend Core</h3>
+                        <p>HTML, CSS, JavaScript</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+                        <h3>Backend Dev</h3>
+                        <p>Python, PHP, Node.js</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+                        <h3>Databases</h3>
+                        <p>MySQL & MongoDB</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-solid fa-network-wired"></i></div>
+                        <h3>API & Integrations</h3>
+                        <p>RESTful API Development & Third-party Integrations</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                        <h3>Responsive Design</h3>
+                        <p>Mobile-first UI/UX implementations</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-brands fa-git-alt"></i></div>
+                        <h3>Version Control</h3>
+                        <p>Git & GitHub Workflow</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-solid fa-cloud"></i></div>
+                        <h3>Cloud Computing</h3>
+                        <p>Deployments, scaling, and cloud architecture</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-solid fa-users-gear"></i></div>
+                        <h3>Collaboration</h3>
+                        <p>Remote Work & Agile Project Management</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="contact-card glass">
+                    <div class="contact-info">
+                        <h2>Let's build something <span>amazing</span> together.</h2>
+                        <p>Feel free to reach out for collaborations, opportunities, or just to say hi!</p>
+                        
+                        <div class="contact-methods">
+                            <div class="method">
+                                <i class="fa-solid fa-phone"></i>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <a href="tel:+254757173906">+254 757173906</a>
+                                </div>
+                            </div>
+                            <!-- Assuming email since normally provided, left out as only phone was given -->
+                        </div>
+                    </div>
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year"></span> Joseph Omega. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
